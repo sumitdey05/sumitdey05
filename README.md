@@ -23,12 +23,13 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-📊 About Me
+## 📊 About Me
 
 <table>
 <tr>
 <td width="62%">
 
+```python
 class Sumit:
     name      = "Sumit Dey"
     role      = "Data Analytics & AI/ML Engineer"
@@ -45,18 +46,14 @@ class Sumit:
 
 me = Sumit()
 me.say_hi()
-
+```
 
 </td>
 <td width="38%" align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Developer Coding Animation" />
+  <img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="320" alt="Developer Coding Animation" />
 </td>
-
-
 </tr>
 </table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 💻 Tech Stack & Tools
 
