@@ -18,14 +18,16 @@
 <a href="mailto:sumitdeycse@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-SUMITDEYCSE%40GMAIL.COM-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/OPEN%2520TO%2520WORK-AI%2520%2526%2520DATA%2520ROLES-10B981%3Fstyle%3Dflat-square" alt="Open to Work" />
+<img src="https://www.google.com/search?q=https://img.shields.io/badge/OPEN%2520TO%2520WORK-AVAILABLE-10B981%3Fstyle%3Dflat-square" alt="Open to Work" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 📊 About Me
 
-<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<table>
+<tr>
+<td width="62%">
 
 class Sumit:
     name      = "Sumit Dey"
@@ -36,7 +38,7 @@ class Sumit:
     github    = "github.com/sumitdey05"
     interests = ["Machine Learning", "Computer Vision", "Data Analytics", "Power BI"]
     currently = "Building end-to-end AI & BI systems"
-    open_to   = "AI/ML & Data Analyst Internships / Roles"
+    open_to   = "AI/ML & Data Analyst Roles"
 
     def say_hi(self):
         print("Let's connect and build something great!")
@@ -45,29 +47,14 @@ me = Sumit()
 me.say_hi()
 
 
-<br clear="both"/>
+</td>
+<td width="38%" align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Developer Coding Animation" />
+</td>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-💼 Experience
-
-Role & Organization
-
-Duration
-
-Key Impact
-
-Data Analyst Intern — Bluestock Fintech
-
-Apr 2026 – May 2026
-
-SQL & Python data validation, EDA, and Power BI KPI dashboards.
-
-AI/ML Trainee — Ardent Computech Pvt. Ltd.
-
-Jul 2025 – Aug 2025
-
-Data preprocessing, feature engineering, and Scikit-learn modeling.
+</tr>
+</table>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
