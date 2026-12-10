@@ -1,6 +1,6 @@
 <!-- Header Wave Animation -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d2149,40:091632,75:050b18,100:02040a&height=230&section=header&text=Sumit%20Dey&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analytics%20%7C%20AI%2FML%20Engineering%20%7C%20Computer%20Vision&descAlignY=60&descSize=16&descColor=bae6fd" width="100%" alt="Sumit Dey Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,30:0a1e4a,65:0284c7,100:38bdf8&height=230&section=header&text=Sumit%20Dey&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analytics%20%7C%20AI%2FML%20Engineering%20%7C%20Computer%20Vision&descAlignY=60&descSize=16&descColor=e0f2fe" width="100%" alt="Sumit Dey Banner" />
 </p>
 
 <!-- Typing SVG -->
@@ -181,5 +181,5 @@ me.say_hi()
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02040a,25:050b18,60:091632,100:0d2149&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&animation=fadeIn" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,35:0284c7,70:0a1e4a,100:030712&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&animation=fadeIn" width="100%" alt="Footer Banner" />
 </p>
