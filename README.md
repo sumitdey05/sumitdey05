@@ -23,19 +23,18 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-📊 About Me
+## 📊 About Me
 
-<table>
-<tr>
-<td width="62%">
+<img align="right" width="310" src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/programmer.gif" alt="Developer Coding Animation" />
 
+```python
 class Sumit:
     name      = "Sumit Dey"
     role      = "Data Analytics & AI/ML Engineer"
     education = "B.Tech CSE '27 @ Techno Main Salt Lake"
     location  = "Kolkata, India"
     email     = "sumitdeycse@gmail.com"
-    github    = "github.com/sumitdey05"
+    github    = "[github.com/sumitdey05](https://github.com/sumitdey05)"
     interests = ["Machine Learning", "Computer Vision", "Data Analytics", "Power BI"]
     currently = "Building end-to-end AI & BI systems"
     open_to   = "AI/ML & Data Analyst Roles"
@@ -45,16 +44,9 @@ class Sumit:
 
 me = Sumit()
 me.say_hi()
+```
 
-
-</td>
-<td width="38%" align="center">
-<img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/programmer.gif" width="320" alt="Developer Coding Animation" />
-</td>
-</tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<br clear="both"/>
 
 💻 Tech Stack & Tools
 
