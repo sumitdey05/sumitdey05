@@ -18,18 +18,17 @@
 <a href="mailto:sumitdeycse@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-SUMITDEYCSE%40GMAIL.COM-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/OPEN%2520TO%2520WORK-AVAILABLE-10B981%3Fstyle%3Dflat-square" alt="Open to Work" />
+<img src="https://www.google.com/search?q=https://img.shields.io/badge/OPEN_TO_WORK-AVAILABLE-10B981%3Fstyle%3Dflat-square" alt="Open to Work" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## 📊 About Me
+📊 About Me
 
 <table>
 <tr>
 <td width="62%">
 
-```python
 class Sumit:
     name      = "Sumit Dey"
     role      = "Data Analytics & AI/ML Engineer"
@@ -46,14 +45,16 @@ class Sumit:
 
 me = Sumit()
 me.say_hi()
-```
+
 
 </td>
 <td width="38%" align="center">
-  <img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="320" alt="Developer Coding Animation" />
+<img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/programmer.gif" width="320" alt="Developer Coding Animation" />
 </td>
 </tr>
 </table>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 💻 Tech Stack & Tools
 
